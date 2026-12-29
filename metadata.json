@@ -1,0 +1,8 @@
+{
+  "name": "Remix CobroYa",
+  "description": "Terminal de cobro inmediato bancario (C2P / Débito Inmediato) con clave dinámica por banco y cobro por Plataforma Patria con cédula y teléfono.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
